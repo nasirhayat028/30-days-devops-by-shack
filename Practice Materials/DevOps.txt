@@ -153,6 +153,17 @@ root@ubuntu:/opt/apache-tomcat-9.0.65/conf# history
    apt-get install maven -y
    
 
+________________________________________________________________________________
+
+DAY-04
+
+JENKINS
+
+what is jenkins
+
+jenkins is cicd tool that helps in continuos dilvery and continous deployment
+in this we add multiple stages in pipeline like building application testing pushing security testing dependensis checking docker image building pushing
+
 
 
 
