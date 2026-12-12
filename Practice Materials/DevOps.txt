@@ -1,0 +1,173 @@
+DAY - 01
+
+DevOps
+
+Development -> Code..
+Operations -> build,testing,security,analysis, deployment, manage!!
+
+CODE TO PROD.. is devops!!
+
+__
+CI/CD -> Continous Integration || Continous Deployment/Development
+
+CI-> CI means that myltiple commits and changes integrated in the shared repo that done by multiple developers without effecting the live app or the prod enviroment 
+
+CI->COMMIT, BUILD, AUTOMATION BUILD REPORTING THE RESULT 
+
+
+CD-> CONTINUOS DEPLOYMENT 
+Diff b/w Dilivery || deployment
+
+Continous deployment is when we are completely automating the deployment is called Cont..deployment
+and when some manual steps needed that called Continius delivery!!
+like pushing button for deployment 
+
+
+inside the CD;
+Deployment Pipeline
+automated deploy 
+testing
+release rollback
+monitoring
+
+______________
+5 ENVIROMENT;
+dev
+QA -> Quality ausurance enviroment(testing)
+PPD -> pre-relead prod || lower version of prod
+Prod -> Production dev
+DR -> Desaster recovery
+
+____
+
+through DevOps we get benifits like
+Time saved
+early bug detection
+increased collaboration
+improved quality
+agility & flexibility
+
+_______
+
+
+
+_____________________________________________________________________________
+
+DAY - 02
+
+
+MAVEN
+what is maven!!
+
+what is dependencies||Artifcats||plugins
+ 
+Maven Lifecycle 
+	clean lifecycle
+	default lifecycle
+	site lifecycle
+
+for devops we mostly go with default lifecycle
+
+commands!!
+validate
+compile (syntax based error checking)
+test (first it will run vslidate copile then test and ...)
+pacakge 
+install
+deploy
+Clean..
+mvn clean pacakge
+java -jar target/sprin***.jar
+
+wht is Nexus!!
+repo for atiacts storing like github for sourcecode
+
+________________________________________________________________________________
+
+DAY - 03
+
+wht is Apache Tomacat?
+how it works ..
+
+Linux comands!!
+mkdir **
+cd **
+ls 
+ls -lrt
+
+-rw-rw-r-- means
+read write execute
+4    2      1 number denotes
+owner group others
+
+chmod
+
+chmod 776 n.txt
+chmod -R 777 nasir
+
+rm -rf
+
+touch 1.txt
+cp
+wget 
+
+____
+installing and setup of tomacate!!
+root@ubuntu:/opt/apache-tomcat-9.0.65/conf# history
+    1  smartctl -a /dev/nvme0
+    2  sudo apt install smartmontools
+    3  sydo smartctl -a /dev/nvme0
+    4  sudo smartctl -a /dev/nvme0
+    5  cd /opt/apache-tomcat-9.0.65/conf
+    6  sudo vi tomcat-users.xml
+    7  sudo nano tomcat-users.xml
+    8  sudo vi tomcat-users.xml
+    9  nano /opt/apache-tomcat-9.0.65/conf/tomcat-users.xml
+   10  apt update && apt install -y vim
+   11  nano /opt/apache-tomcat-9.0.65/conf/tomcat-users.xml
+   12  # Stop Tomcat if it is currently running
+   13  /opt/apache-tomcat-9.0.65/bin/shutdown.sh
+   14  # Remove the entire Tomcat directory
+   15  rm -rf /opt/apache-tomcat-9.0.65
+   16  cd ..
+   17  cd ../..
+   18  cd opt
+   19  ls
+   20  cd /opt
+   21  sudo wget https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.65/bin/apache-tomcat-9.0.65.tar.gz
+   22  sudo tar -xvf apache-tomcat-9.0.65.tar.gz
+   23  cd /opt/apache-tomcat-9.0.65/conf
+   24  ls
+   25  sudo vi tomcat-users.xml
+   26  sudo ln -s /opt/apache-tomcat-9.0.65/bin/startup.sh /usr/bin/startTomcat
+   27  sudo ln -s /opt/apache-tomcat-9.0.65/bin/shutdown.sh /usr/bin/stopTomcat
+   28  sudo vi /opt/apache-tomcat-9.0.65/webapps/manager/META-INF/context.xml
+   29  sudo vi /opt/apache-tomcat-9.0.65/webapps/host-manager/META-INF/context.xml
+   30  sudo stopTomcat
+   31  sudo startTomcat
+   
+   reember that yuh must installed java otherwise it will not work
+   
+   apt-get update -y
+   apt-get install openjdk..... -y
+   apt-get install maven -y
+   
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________
+
+
+Questions!!
+
+DevOps? 
+CI/CD?
+
+
+
