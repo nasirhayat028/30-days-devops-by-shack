@@ -164,8 +164,16 @@ what is jenkins
 jenkins is cicd tool that helps in continuos dilvery and continous deployment
 in this we add multiple stages in pipeline like building application testing pushing security testing dependensis checking docker image building pushing
 
+maven-node-github-sonarqube-dependencecheks-docker-k8s
 
+using plugins to integrate the tools in jenkins...
+integration with plugins
+UI is user friendly
+Easily managable
+we can easily add a node for buildings jobs
 
+installlation!!
+you must have java
 
 
 
